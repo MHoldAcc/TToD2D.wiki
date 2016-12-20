@@ -9,6 +9,8 @@
 ## Priorities
 
 ## Set Milestones
-
+### Basic implementation
+### Testing
+### Further implementation
 ## Add further issues if exist
 
