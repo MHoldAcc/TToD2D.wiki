@@ -12,5 +12,10 @@
 ### Basic implementation
 ### Testing
 ### Further implementation
+
 ## Add further issues if exist
 
+#Gamedesign
+## Define Races
+
+## Define all characters
