@@ -16,4 +16,4 @@ ___deadline : 01.01.2017
 ## Define Races
 human, dwarf, dragonpeeps, "Big Daddy's"
 ## Define all characters
-all from ttod, pinguin lars treant dryad dungeon_appropriat_boss Party Pooper
+Steve, Lich, Undead, Dragon, shepard, Goblinoid, Bandit, Spider pinguin lars treant dryad dungeon_appropriat_boss Party Pooper
